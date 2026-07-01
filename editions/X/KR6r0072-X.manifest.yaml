@@ -1,0 +1,2440 @@
+canonical_identifier: bkk:krp/KR6r0072/X/v1
+canonical_location: https://kanripo.org/bkk/KR6r0072/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 法華經持驗記
+  identifiers:
+    krp: KR6r0072
+    cbeta: X78n1541
+    cbeta_old_id: X78n1541
+    authorityid: CA0000838
+    json_key: X1541
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X78/X78n1541.xml
+    old_id: X78n1541
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0072_000-X.yaml, hash: 'sha256:105aee21fc5110939540dec0a5d4b3393f3c89247b7fcc70e15c5372d3525af0'}
+  - {seq: 1, filename: KR6r0072_001-X.yaml, hash: 'sha256:2f972d23694d3723d4641d7dd154857da23da9a0cf744da572db524424ee126d'}
+  - {seq: 2, filename: KR6r0072_002-X.yaml, hash: 'sha256:1a65787d9db69ce604b2240b963f8134fc912cf134d935ebc1b5a6112e633565'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0072_000-X.markers.yaml, hash: 'sha256:a4273daf1b19dc3b435181f192c626b4061ae9bd04deb7f9048a3b7532bd0e04'}
+  - {seq: 1, role: markers, filename: assets/KR6r0072_001-X.markers.yaml, hash: 'sha256:3a206978f085235ed66a0a5ebfaf18c5228f4c7782b34b85734cc50572f482f5'}
+  - {seq: 2, role: markers, filename: assets/KR6r0072_002-X.markers.yaml, hash: 'sha256:37547e2cd678258f202b7978b9d69c49dbb0dedf1fd8f3648ba7449ade15d590'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6r0072_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1541-A 法華經持驗紀序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0072_X_000-mulu-2
+    span:
+    - front
+    - 680
+    - 680
+  label: No. 1541-B 勸流通法華持驗引
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0072_X_000-mulu-3
+    span:
+    - front
+    - 1153
+    - 1153
+  label: 歷朝法華持驗目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 21571
+  label: 歷朝法華持驗紀卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 晉
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: 晉燉煌郡釋曇摩羅剎
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-3
+    span:
+    - body
+    - 129
+    - 129
+  label: 晉釋鳩摩羅什
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-4
+    span:
+    - body
+    - 354
+    - 354
+  label: 晉天竺比丘摩訶羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-5
+    span:
+    - body
+    - 518
+    - 518
+  label: 晉長安釋䟦澄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-6
+    span:
+    - body
+    - 693
+    - 693
+  label: 晉釋慧遠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-7
+    span:
+    - body
+    - 1067
+    - 1067
+  label: 晉釋慧持
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-8
+    span:
+    - body
+    - 1266
+    - 1266
+  label: 晉釋僧叡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-9
+    span:
+    - body
+    - 1394
+    - 1394
+  label: 晉剡東釋法崇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-10
+    span:
+    - body
+    - 1471
+    - 1471
+  label: 晉彭城郡釋道融
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-11
+    span:
+    - body
+    - 1546
+    - 1546
+  label: 晉釋曇翼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-12
+    span:
+    - body
+    - 1883
+    - 1883
+  label: 晉京師瓦官寺釋法曠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-13
+    span:
+    - body
+    - 2021
+    - 2021
+  label: 晉西蜀石室山釋法緒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-14
+    span:
+    - body
+    - 2101
+    - 2101
+  label: 晉釋法義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-15
+    span:
+    - body
+    - 2175
+    - 2175
+  label: 晉瓦官僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-16
+    span:
+    - body
+    - 2263
+    - 2263
+  label: 晉劉程之
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-17
+    span:
+    - body
+    - 2550
+    - 2550
+  label: 南朝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-18
+    span:
+    - body
+    - 2550
+    - 2550
+  label: 宋罽賓國沙門求那䟦摩
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-19
+    span:
+    - body
+    - 2735
+    - 2735
+  label: 宋釋道生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-20
+    span:
+    - body
+    - 2946
+    - 2946
+  label: 宋釋法莊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-21
+    span:
+    - body
+    - 3016
+    - 3016
+  label: 宋釋慧慶
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-22
+    span:
+    - body
+    - 3094
+    - 3094
+  label: 宋京師南㵎寺釋道冏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-23
+    span:
+    - body
+    - 3181
+    - 3181
+  label: 宋釋曇諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-24
+    span:
+    - body
+    - 3457
+    - 3457
+  label: 宋釋曇邃
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-25
+    span:
+    - body
+    - 3569
+    - 3569
+  label: 宋釋普明
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-26
+    span:
+    - body
+    - 3618
+    - 3618
+  label: 宋釋寶通
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-27
+    span:
+    - body
+    - 3718
+    - 3718
+  label: 宋釋僧登
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-28
+    span:
+    - body
+    - 3804
+    - 3804
+  label: 宋釋法慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-29
+    span:
+    - body
+    - 3884
+    - 3884
+  label: 宋釋慧亮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-30
+    span:
+    - body
+    - 3957
+    - 3957
+  label: 宋揚州釋慧果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-31
+    span:
+    - body
+    - 4058
+    - 4058
+  label: 宋京師釋慧益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-32
+    span:
+    - body
+    - 4175
+    - 4175
+  label: 宋釋僧瑜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-33
+    span:
+    - body
+    - 4271
+    - 4271
+  label: 宋尼慧玉
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-34
+    span:
+    - body
+    - 4345
+    - 4345
+  label: 宋尼道壽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-35
+    span:
+    - body
+    - 4372
+    - 4372
+  label: 宋蜀都羅璵妻費氏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-36
+    span:
+    - body
+    - 4419
+    - 4419
+  label: 宋簡靜寺尼智通
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-37
+    span:
+    - body
+    - 4497
+    - 4497
+  label: 宋王玄謨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-38
+    span:
+    - body
+    - 4589
+    - 4589
+  label: 宋孫彥曾
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-39
+    span:
+    - body
+    - 4652
+    - 4652
+  label: 齊釋慧進
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-40
+    span:
+    - body
+    - 4749
+    - 4749
+  label: 齊釋弘明
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-41
+    span:
+    - body
+    - 4815
+    - 4815
+  label: 齊釋法匱
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-42
+    span:
+    - body
+    - 4934
+    - 4934
+  label: 齊釋慧豫
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-43
+    span:
+    - body
+    - 5025
+    - 5025
+  label: 齊釋超辨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-44
+    span:
+    - body
+    - 5116
+    - 5116
+  label: 齊釋慧基
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-45
+    span:
+    - body
+    - 5233
+    - 5233
+  label: 齊釋僧侯
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-46
+    span:
+    - body
+    - 5332
+    - 5332
+  label: 齊竟陵文宣王蕭子良
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-47
+    span:
+    - body
+    - 5430
+    - 5430
+  label: 齊劉虬
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-48
+    span:
+    - body
+    - 5523
+    - 5523
+  label: 梁釋慧約
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-49
+    span:
+    - body
+    - 5714
+    - 5714
+  label: 梁釋法雲
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-50
+    span:
+    - body
+    - 5862
+    - 5862
+  label: 梁雲光法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-51
+    span:
+    - body
+    - 5922
+    - 5922
+  label: 梁釋道琳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-52
+    span:
+    - body
+    - 6003
+    - 6003
+  label: 梁釋法懍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-53
+    span:
+    - body
+    - 6117
+    - 6117
+  label: 梁釋法忍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-54
+    span:
+    - body
+    - 6190
+    - 6190
+  label: 梁荊州釋僧遷
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-55
+    span:
+    - body
+    - 6266
+    - 6266
+  label: 梁吳興尼道蹟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-56
+    span:
+    - body
+    - 6352
+    - 6352
+  label: 梁剡川有尼法宣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-57
+    span:
+    - body
+    - 6410
+    - 6410
+  label: 梁徵士庾銑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-58
+    span:
+    - body
+    - 6568
+    - 6568
+  label: 梁甄玄成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-59
+    span:
+    - body
+    - 6647
+    - 6647
+  label: 梁華手尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-60
+    span:
+    - body
+    - 6718
+    - 6718
+  label: 陳南嶽尊者慧思
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-61
+    span:
+    - body
+    - 7223
+    - 7223
+  label: 陳釋玄光
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-62
+    span:
+    - body
+    - 7382
+    - 7382
+  label: 陳徐孝克
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-63
+    span:
+    - body
+    - 7485
+    - 7485
+  label: 北朝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-64
+    span:
+    - body
+    - 7485
+    - 7485
+  label: 北魏釋僧照
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-65
+    span:
+    - body
+    - 7796
+    - 7796
+  label: 北魏釋志湛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-66
+    span:
+    - body
+    - 7897
+    - 7897
+  label: 北魏盧景裕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-67
+    span:
+    - body
+    - 7946
+    - 7946
+  label: 北齊林慮山釋法上
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-68
+    span:
+    - body
+    - 8129
+    - 8129
+  label: 北周釋慧命
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-69
+    span:
+    - body
+    - 8299
+    - 8299
+  label: 北周釋慧遠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-70
+    span:
+    - body
+    - 8453
+    - 8453
+  label: 隋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-71
+    span:
+    - body
+    - 8453
+    - 8453
+  label: 隋天台修禪寺智者大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-72
+    span:
+    - body
+    - 9128
+    - 9128
+  label: 隋衡嶽寺釋僧照
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-73
+    span:
+    - body
+    - 9217
+    - 9217
+  label: 隋衡州釋大善
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-74
+    span:
+    - body
+    - 9341
+    - 9341
+  label: 隋荊州釋慧成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-75
+    span:
+    - body
+    - 9482
+    - 9482
+  label: 隋終南山悟真寺釋慧超
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-76
+    span:
+    - body
+    - 9627
+    - 9627
+  label: 隋釋慧威
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-77
+    span:
+    - body
+    - 9691
+    - 9691
+  label: 隋天台國清寺釋灌頂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-78
+    span:
+    - body
+    - 9936
+    - 9936
+  label: 隋靈隱南天竺寺釋真觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-79
+    span:
+    - body
+    - 10059
+    - 10059
+  label: 隋天台釋普明
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-80
+    span:
+    - body
+    - 10189
+    - 10189
+  label: 隋天台國清寺釋智越
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-81
+    span:
+    - body
+    - 10281
+    - 10281
+  label: 隋釋智璪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-82
+    span:
+    - body
+    - 10431
+    - 10431
+  label: 隋釋智晞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-83
+    span:
+    - body
+    - 10620
+    - 10620
+  label: 隋揚州正見寺釋法嚮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-84
+    span:
+    - body
+    - 10746
+    - 10746
+  label: 隋釋等觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-85
+    span:
+    - body
+    - 10813
+    - 10813
+  label: 隋廬山福林寺釋大志
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-86
+    span:
+    - body
+    - 10895
+    - 10895
+  label: 隋荊州清溪山釋道悅
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-87
+    span:
+    - body
+    - 10999
+    - 10999
+  label: 隋懷州栢尖山寺釋曇詢
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-88
+    span:
+    - body
+    - 11122
+    - 11122
+  label: 隋蔚州釋曇韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-89
+    span:
+    - body
+    - 11281
+    - 11281
+  label: 隋江都安樂寺釋慧海
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-90
+    span:
+    - body
+    - 11418
+    - 11418
+  label: 隋益州招提寺釋慧恭
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-91
+    span:
+    - body
+    - 11537
+    - 11537
+  label: 隋釋法充
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-92
+    span:
+    - body
+    - 11642
+    - 11642
+  label: 隋釋法朗
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-93
+    span:
+    - body
+    - 11731
+    - 11731
+  label: 隋雍州釋法喜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-94
+    span:
+    - body
+    - 11814
+    - 11814
+  label: 隋終南山悟真寺釋法誠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-95
+    span:
+    - body
+    - 12016
+    - 12016
+  label: 隋釋法安
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-96
+    span:
+    - body
+    - 12093
+    - 12093
+  label: 隋釋法泰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-97
+    span:
+    - body
+    - 12227
+    - 12227
+  label: 隋黃州濟華寺釋玄秀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-98
+    span:
+    - body
+    - 12282
+    - 12282
+  label: 隋釋行堅
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-99
+    span:
+    - body
+    - 12553
+    - 12553
+  label: 隋居士陸淳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-100
+    span:
+    - body
+    - 12629
+    - 12629
+  label: 隋嚴恭
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-101
+    span:
+    - body
+    - 12747
+    - 12747
+  label: 隋臨沂王梵行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-102
+    span:
+    - body
+    - 12805
+    - 12805
+  label: 隋刺史崔彥武
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-103
+    span:
+    - body
+    - 12931
+    - 12931
+  label: 唐
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-104
+    span:
+    - body
+    - 12931
+    - 12931
+  label: 唐京兆西明寺律師道宣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-105
+    span:
+    - body
+    - 13231
+    - 13231
+  label: 唐釋吉藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-106
+    span:
+    - body
+    - 13374
+    - 13374
+  label: 唐釋惠主
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-107
+    span:
+    - body
+    - 13511
+    - 13511
+  label: 唐京師大慈恩寺釋玄奘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-108
+    span:
+    - body
+    - 13695
+    - 13695
+  label: 唐京師普光寺釋玄琬
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-109
+    span:
+    - body
+    - 13861
+    - 13861
+  label: 唐大慈恩寺釋窺基
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-110
+    span:
+    - body
+    - 14073
+    - 14073
+  label: 唐攝山棲霞寺釋智聰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-111
+    span:
+    - body
+    - 14196
+    - 14196
+  label: 唐蘇州通玄寺釋智琰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-112
+    span:
+    - body
+    - 14361
+    - 14361
+  label: 唐梓州釋智通
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-113
+    span:
+    - body
+    - 14432
+    - 14432
+  label: 唐天台法華寺釋智威
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-114
+    span:
+    - body
+    - 14718
+    - 14718
+  label: 唐釋慧達
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-115
+    span:
+    - body
+    - 14800
+    - 14800
+  label: 唐雍州醴泉寺釋遺俗
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-116
+    span:
+    - body
+    - 14916
+    - 14916
+  label: 唐京兆大慈恩寺釋義忠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-117
+    span:
+    - body
+    - 15034
+    - 15034
+  label: 唐釋法融
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-118
+    span:
+    - body
+    - 15140
+    - 15140
+  label: 唐蒲州釋法徹
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-119
+    span:
+    - body
+    - 15268
+    - 15268
+  label: 唐韶州南華寺釋法達
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-120
+    span:
+    - body
+    - 15479
+    - 15479
+  label: 唐釋法璿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-121
+    span:
+    - body
+    - 15548
+    - 15548
+  label: 唐洛京聖善寺釋無畏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-122
+    span:
+    - body
+    - 15789
+    - 15789
+  label: 唐東陽清泰寺釋玄朗
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-123
+    span:
+    - body
+    - 15921
+    - 15921
+  label: 唐台山國清寺釋湛然
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-124
+    span:
+    - body
+    - 16190
+    - 16190
+  label: 唐越州大曆寺釋神邕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-125
+    span:
+    - body
+    - 16295
+    - 16295
+  label: 唐佛隴釋道暹
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-126
+    span:
+    - body
+    - 16336
+    - 16336
+  label: 唐蘇州支硎山釋道遵
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-127
+    span:
+    - body
+    - 16519
+    - 16519
+  label: 唐潤州石𡉏山釋神悟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-128
+    span:
+    - body
+    - 16676
+    - 16676
+  label: 唐京師大安國寺釋志鄰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-129
+    span:
+    - body
+    - 16812
+    - 16812
+  label: 唐京師龍興寺釋楚金
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-130
+    span:
+    - body
+    - 17195
+    - 17195
+  label: 唐釋大光
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-131
+    span:
+    - body
+    - 17441
+    - 17441
+  label: 唐五臺山清涼國師澄觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-132
+    span:
+    - body
+    - 17691
+    - 17691
+  label: 唐吳郡包山寺釋慧因
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-133
+    span:
+    - body
+    - 17835
+    - 17835
+  label: 唐元和僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-134
+    span:
+    - body
+    - 17894
+    - 17894
+  label: 唐洛陽香山寺釋鑑空
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-135
+    span:
+    - body
+    - 18443
+    - 18443
+  label: 唐釋守素
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-136
+    span:
+    - body
+    - 18579
+    - 18579
+  label: 唐釋無言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-137
+    span:
+    - body
+    - 18650
+    - 18650
+  label: 唐釋妙行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-138
+    span:
+    - body
+    - 18746
+    - 18746
+  label: 唐釋遂端
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-139
+    span:
+    - body
+    - 18846
+    - 18846
+  label: 唐釋元慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-140
+    span:
+    - body
+    - 18924
+    - 18924
+  label: 唐汴州廣福寺釋功逈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-141
+    span:
+    - body
+    - 19044
+    - 19044
+  label: 唐衡州釋楚雲
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-142
+    span:
+    - body
+    - 19218
+    - 19218
+  label: 唐悟真寺僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-143
+    span:
+    - body
+    - 19352
+    - 19352
+  label: 唐孫咸
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-144
+    span:
+    - body
+    - 19708
+    - 19708
+  label: 唐尼法信
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-145
+    span:
+    - body
+    - 19870
+    - 19870
+  label: 唐岑文本
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-146
+    span:
+    - body
+    - 19986
+    - 19986
+  label: 唐黃門侍郎王淹
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-147
+    span:
+    - body
+    - 20055
+    - 20055
+  label: 唐隆州令狐元軌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-148
+    span:
+    - body
+    - 20129
+    - 20129
+  label: 唐大理丞董雄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-149
+    span:
+    - body
+    - 20256
+    - 20256
+  label: 唐令史史阿誓
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-150
+    span:
+    - body
+    - 20320
+    - 20320
+  label: 唐右監門校尉李山龍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-151
+    span:
+    - body
+    - 20541
+    - 20541
+  label: 唐長安高表仁之孫
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-152
+    span:
+    - body
+    - 20788
+    - 20788
+  label: 唐京師人潘果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-153
+    span:
+    - body
+    - 20930
+    - 20930
+  label: 唐少常伯崔義起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-154
+    span:
+    - body
+    - 21167
+    - 21167
+  label: 唐馬郎婦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-155
+    span:
+    - body
+    - 21351
+    - 21351
+  label: 唐黃氏二女
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0072_X_001-mulu-156
+    span:
+    - body
+    - 21454
+    - 21454
+  label: 唐都水使蘇長妾
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 13446
+  label: 歷朝法華持驗紀卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 五代十國
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: 五代大慈寺有僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-3
+    span:
+    - body
+    - 200
+    - 200
+  label: 吳越錢塘永明寺釋道潛
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-4
+    span:
+    - body
+    - 330
+    - 330
+  label: 吳越永明寺智覺禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-5
+    span:
+    - body
+    - 706
+    - 706
+  label: 吳越溫州大雲寺釋鴻楚
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-6
+    span:
+    - body
+    - 816
+    - 816
+  label: 吳越杭州龍興寺釋可周
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-7
+    span:
+    - body
+    - 935
+    - 935
+  label: 晉宣州應瑞院釋自新
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-8
+    span:
+    - body
+    - 1221
+    - 1221
+  label: 周齊州開元寺釋義楚
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-9
+    span:
+    - body
+    - 1321
+    - 1321
+  label: 宋
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-10
+    span:
+    - body
+    - 1321
+    - 1321
+  label: 宋釋紹巖
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-11
+    span:
+    - body
+    - 1472
+    - 1472
+  label: 宋釋羲寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-12
+    span:
+    - body
+    - 1637
+    - 1637
+  label: 宋釋義通
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-13
+    span:
+    - body
+    - 1769
+    - 1769
+  label: 宋釋晤恩
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-14
+    span:
+    - body
+    - 1884
+    - 1884
+  label: 宋汝州首山釋省念
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-15
+    span:
+    - body
+    - 2067
+    - 2067
+  label: 宋釋知禮
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-16
+    span:
+    - body
+    - 2336
+    - 2336
+  label: 宋靈隱天竺寺釋遵式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-17
+    span:
+    - body
+    - 2581
+    - 2581
+  label: 宋開寶寺法華大士志言
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-18
+    span:
+    - body
+    - 2808
+    - 2808
+  label: 宋東掖山能仁寺釋本如
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-19
+    span:
+    - body
+    - 2994
+    - 2994
+  label: 宋靈隱天竺寺釋祖韶
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-20
+    span:
+    - body
+    - 3110
+    - 3110
+  label: 宋釋有嚴
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-21
+    span:
+    - body
+    - 3249
+    - 3249
+  label: 宋釋處咸
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-22
+    span:
+    - body
+    - 3369
+    - 3369
+  label: 宋釋靈照
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-23
+    span:
+    - body
+    - 3515
+    - 3515
+  label: 宋釋可久
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-24
+    span:
+    - body
+    - 3730
+    - 3730
+  label: 宋溫州法明院釋繼忠
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-25
+    span:
+    - body
+    - 3809
+    - 3809
+  label: 宋釋思照
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-26
+    span:
+    - body
+    - 3890
+    - 3890
+  label: 宋明州釋中立
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-27
+    span:
+    - body
+    - 4049
+    - 4049
+  label: 宋姑蘇無量壽院釋淨梵
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-28
+    span:
+    - body
+    - 4255
+    - 4255
+  label: 宋釋覃異
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-29
+    span:
+    - body
+    - 4343
+    - 4343
+  label: 宋會稽道味山釋宗利
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-30
+    span:
+    - body
+    - 4473
+    - 4473
+  label: 宋溫州釋道琛
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-31
+    span:
+    - body
+    - 4597
+    - 4597
+  label: 宋釋從雅
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-32
+    span:
+    - body
+    - 4736
+    - 4736
+  label: 宋釋含瑩
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-33
+    span:
+    - body
+    - 4789
+    - 4789
+  label: 宋釋祖南
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-34
+    span:
+    - body
+    - 4857
+    - 4857
+  label: 宋喻思淨
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-35
+    span:
+    - body
+    - 4923
+    - 4923
+  label: 宋徵士左伸
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-36
+    span:
+    - body
+    - 5014
+    - 5014
+  label: 宋仁和范儼
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-37
+    span:
+    - body
+    - 5099
+    - 5099
+  label: 宋汴京張慶
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-38
+    span:
+    - body
+    - 5289
+    - 5289
+  label: 宋無為軍使李遇
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-39
+    span:
+    - body
+    - 5340
+    - 5340
+  label: 宋刑部都官陸沅
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-40
+    span:
+    - body
+    - 5517
+    - 5517
+  label: 宋晁待制說之
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-41
+    span:
+    - body
+    - 5559
+    - 5559
+  label: 宋張秉
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-42
+    span:
+    - body
+    - 5850
+    - 5850
+  label: 宋遂州姜學士
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-43
+    span:
+    - body
+    - 6050
+    - 6050
+  label: 宋南海潘冕
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-44
+    span:
+    - body
+    - 6152
+    - 6152
+  label: 宋湖州城南屠戶陸翁
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-45
+    span:
+    - body
+    - 6399
+    - 6399
+  label: 宋朱氏如一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-46
+    span:
+    - body
+    - 6533
+    - 6533
+  label: 宋德興縣董母李氏
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-47
+    span:
+    - body
+    - 6580
+    - 6580
+  label: 宋歐陽文忠妓
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-48
+    span:
+    - body
+    - 6698
+    - 6698
+  label: 宋趙母
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-49
+    span:
+    - body
+    - 6757
+    - 6757
+  label: 宋潮山黃婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-50
+    span:
+    - body
+    - 6817
+    - 6817
+  label: 宋秦氏淨堅
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-51
+    span:
+    - body
+    - 6875
+    - 6875
+  label: 宋宜人陸氏
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-52
+    span:
+    - body
+    - 6934
+    - 6934
+  label: 元
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-53
+    span:
+    - body
+    - 6934
+    - 6934
+  label: 元錢塘普福寺釋弘濟
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-54
+    span:
+    - body
+    - 7111
+    - 7111
+  label: 元陳君璋
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-55
+    span:
+    - body
+    - 7190
+    - 7190
+  label: 明
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-56
+    span:
+    - body
+    - 7190
+    - 7190
+  label: 明天台能仁寺釋善繼
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-57
+    span:
+    - body
+    - 7314
+    - 7314
+  label: 明五雲山雲棲寺蓮池大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-58
+    span:
+    - body
+    - 7685
+    - 7685
+  label: 明釋德清
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-59
+    span:
+    - body
+    - 8024
+    - 8024
+  label: 明金陵大報恩寺釋洪恩
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-60
+    span:
+    - body
+    - 8183
+    - 8183
+  label: 明天台佛隴巖釋真覺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-61
+    span:
+    - body
+    - 8375
+    - 8375
+  label: 明釋真清
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-62
+    span:
+    - body
+    - 8659
+    - 8659
+  label: 明天台石城釋性專
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-63
+    span:
+    - body
+    - 8954
+    - 8954
+  label: 明釋傳燈
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-64
+    span:
+    - body
+    - 9306
+    - 9306
+  label: 明武林西溪釋傳記
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-65
+    span:
+    - body
+    - 9477
+    - 9477
+  label: 明雲棲寺釋廣莫
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-66
+    span:
+    - body
+    - 9735
+    - 9735
+  label: 明釋廣承字
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-67
+    span:
+    - body
+    - 9830
+    - 9830
+  label: 明江陰釋僧復
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-68
+    span:
+    - body
+    - 9899
+    - 9899
+  label: 明釋性天
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-69
+    span:
+    - body
+    - 10093
+    - 10093
+  label: 明釋濟舟
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-70
+    span:
+    - body
+    - 10548
+    - 10548
+  label: 明釋行仁
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-71
+    span:
+    - body
+    - 10747
+    - 10747
+  label: 明釋永寧
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-72
+    span:
+    - body
+    - 10956
+    - 10956
+  label: 明釋明勳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-73
+    span:
+    - body
+    - 11250
+    - 11250
+  label: 明童子
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-74
+    span:
+    - body
+    - 11371
+    - 11371
+  label: 明龍得孚
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-75
+    span:
+    - body
+    - 11699
+    - 11699
+  label: 明海鹽朱元正
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-76
+    span:
+    - body
+    - 12098
+    - 12098
+  label: 明王立轂
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-77
+    span:
+    - body
+    - 12566
+    - 12566
+  label: 明蘇州尤弘遠
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-78
+    span:
+    - body
+    - 12999
+    - 12999
+  label: 明葛琬
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-79
+    span:
+    - body
+    - 13117
+    - 13117
+  label: 明吳門陳濟生
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0072_X_002-mulu-80
+    span:
+    - body
+    - 13318
+    - 13318
+  label: 明譚工部貞默母
+  type: mulu
+  level: 1
+hash: sha256:10adec6512e05e610a2765ca4d6c100c2bb2ea8c0a107b1a1dcf4eaf71e47c9a
