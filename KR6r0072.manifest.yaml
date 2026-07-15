@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6r0072/v1
 canonical_location: https://kanripo.org/bkk/KR6r0072/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 法華經持驗記
   identifiers:
@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0072_000.yaml, hash: 'sha256:105aee21fc5110939540dec0a5d4b3393f3c89247b7fcc70e15c5372d3525af0'}
-  - {seq: 1, filename: KR6r0072_001.yaml, hash: 'sha256:2f972d23694d3723d4641d7dd154857da23da9a0cf744da572db524424ee126d'}
-  - {seq: 2, filename: KR6r0072_002.yaml, hash: 'sha256:1a65787d9db69ce604b2240b963f8134fc912cf134d935ebc1b5a6112e633565'}
+  - {seq: 0, filename: KR6r0072_000.yaml, hash: 'sha256:3f7c7572d156ce049827479d887abcfa9aaea58f4d9815782c3803cb83702fcb'}
+  - {seq: 1, filename: KR6r0072_001.yaml, hash: 'sha256:c6d9e4947dc49c9b5a98b02ca4742e836064363e97a5a192c92f1257f0461e8c'}
+  - {seq: 2, filename: KR6r0072_002.yaml, hash: 'sha256:dddde5f4fd32260d77830dfb885cc79a407d3809fcf66f8e65f9654d2b275fdd'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0072_000.markers.yaml, hash: 'sha256:930d3f4f29ac4edd34a7d0a6af37b2ccc890e6311efaa7c9f312af57667d4a83'}
-  - {seq: 1, role: markers, filename: assets/KR6r0072_001.markers.yaml, hash: 'sha256:37da03fc407927a927b1c0c99d2c25fdcf60ae601a5fd7ac016893214e1c134c'}
-  - {seq: 2, role: markers, filename: assets/KR6r0072_002.markers.yaml, hash: 'sha256:a8c1eb2672014ced4bc78c365ca1e8e05c370d8d25a8b0b1f21ec82b19439676'}
+  - {seq: 0, role: markers, filename: assets/KR6r0072_000.markers.yaml, hash: 'sha256:c7561e73d0edcbc16e9a69e20857109822a09d133ce2cb5b700e8226a7d0d080'}
+  - {seq: 1, role: markers, filename: assets/KR6r0072_001.markers.yaml, hash: 'sha256:cd1f7c14116473a8c52de5c8e2c8ba180c8af619d912803c245fd4dc259f5590'}
+  - {seq: 2, role: markers, filename: assets/KR6r0072_002.markers.yaml, hash: 'sha256:a74f62eafc26df054685d42739ff64c270e46421e75298dc8503db45fa113452'}
 table_of_contents:
 - ref:
     seq: 0
@@ -2439,4 +2439,7 @@ table_of_contents:
   label: 明譚工部貞默母
   type: mulu
   level: 1
-hash: sha256:dffb8a00ea71772663921209efd9d1b618f357b072da90924526902c73237724
+hash: sha256:8e6c55ffd93230f02f735c7ac38cdc10ea6dcead3b0b8a9f2a817480c013a239
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
