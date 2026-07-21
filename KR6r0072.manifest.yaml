@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0072_000.yaml, hash: 'sha256:3f7c7572d156ce049827479d887abcfa9aaea58f4d9815782c3803cb83702fcb'}
+  - {seq: 0, filename: KR6r0072_000.yaml, hash: 'sha256:63956175bc147d8717304ca4db4d1eb344d7028faaee7c3d284006654e916ffb'}
   - {seq: 1, filename: KR6r0072_001.yaml, hash: 'sha256:c6d9e4947dc49c9b5a98b02ca4742e836064363e97a5a192c92f1257f0461e8c'}
   - {seq: 2, filename: KR6r0072_002.yaml, hash: 'sha256:dddde5f4fd32260d77830dfb885cc79a407d3809fcf66f8e65f9654d2b275fdd'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0072_000.markers.yaml, hash: 'sha256:c7561e73d0edcbc16e9a69e20857109822a09d133ce2cb5b700e8226a7d0d080'}
+  - {seq: 0, role: markers, filename: assets/KR6r0072_000.markers.yaml, hash: 'sha256:fb2c73b2ca83e74d4521613cf4e7586625cb21f2969df2dc4c5b1b32b9f0bf45'}
   - {seq: 1, role: markers, filename: assets/KR6r0072_001.markers.yaml, hash: 'sha256:cd1f7c14116473a8c52de5c8e2c8ba180c8af619d912803c245fd4dc259f5590'}
   - {seq: 2, role: markers, filename: assets/KR6r0072_002.markers.yaml, hash: 'sha256:a74f62eafc26df054685d42739ff64c270e46421e75298dc8503db45fa113452'}
 table_of_contents:
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0072_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1541-A 法華經持驗紀序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0072_X_000-mulu-2
     span:
-    - front
+    - body
     - 680
     - 680
   label: No. 1541-B 勸流通法華持驗引
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0072_X_000-mulu-3
     span:
-    - front
+    - body
     - 1153
     - 1153
   label: 歷朝法華持驗目錄
@@ -2439,7 +2439,7 @@ table_of_contents:
   label: 明譚工部貞默母
   type: mulu
   level: 1
-hash: sha256:8e6c55ffd93230f02f735c7ac38cdc10ea6dcead3b0b8a9f2a817480c013a239
+hash: sha256:08cd80ac2e825628a7cee0fd1771a38cf5ae6616214efaffab139748c5632c0b
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

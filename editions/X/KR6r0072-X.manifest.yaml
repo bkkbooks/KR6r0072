@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0072_000-X.yaml, hash: 'sha256:105aee21fc5110939540dec0a5d4b3393f3c89247b7fcc70e15c5372d3525af0'}
+  - {seq: 0, filename: KR6r0072_000-X.yaml, hash: 'sha256:0bcda08687dc4dd4d856a6d6f946ecc484cdb7e9251fc57f4edf58cce206cfb0'}
   - {seq: 1, filename: KR6r0072_001-X.yaml, hash: 'sha256:2f972d23694d3723d4641d7dd154857da23da9a0cf744da572db524424ee126d'}
   - {seq: 2, filename: KR6r0072_002-X.yaml, hash: 'sha256:1a65787d9db69ce604b2240b963f8134fc912cf134d935ebc1b5a6112e633565'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0072_000-X.markers.yaml, hash: 'sha256:a4273daf1b19dc3b435181f192c626b4061ae9bd04deb7f9048a3b7532bd0e04'}
+  - {seq: 0, role: markers, filename: assets/KR6r0072_000-X.markers.yaml, hash: 'sha256:90b4a1b8bfd21e06d1a2172eae3ecf679d980d6b85dfaf53ef6568f393dacc04'}
   - {seq: 1, role: markers, filename: assets/KR6r0072_001-X.markers.yaml, hash: 'sha256:3a206978f085235ed66a0a5ebfaf18c5228f4c7782b34b85734cc50572f482f5'}
   - {seq: 2, role: markers, filename: assets/KR6r0072_002-X.markers.yaml, hash: 'sha256:37547e2cd678258f202b7978b9d69c49dbb0dedf1fd8f3648ba7449ade15d590'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0072_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1541-A 法華經持驗紀序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0072_X_000-mulu-2
     span:
-    - front
+    - body
     - 680
     - 680
   label: No. 1541-B 勸流通法華持驗引
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0072_X_000-mulu-3
     span:
-    - front
+    - body
     - 1153
     - 1153
   label: 歷朝法華持驗目錄
@@ -2437,4 +2437,4 @@ table_of_contents:
   label: 明譚工部貞默母
   type: mulu
   level: 1
-hash: sha256:10adec6512e05e610a2765ca4d6c100c2bb2ea8c0a107b1a1dcf4eaf71e47c9a
+hash: sha256:ee4fadc3591bc37f751ea4150788e92093f1d92e4061db1fddb2d16d656fce98
